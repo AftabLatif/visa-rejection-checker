@@ -1,6 +1,6 @@
 # Visa Rejection Checker
 
-Free visa readiness score and red-flag checker by [SA Travel](https://aftablatif.cv).
+Free visa readiness score and red-flag checker by [SA Travel & Visa Consultancy](https://aftablatif.cv).
 
 ## Use the tool
 
@@ -21,7 +21,7 @@ Open `index.html` in this repository, or use the GitHub Pages site for this repo
 - Do not enter or share a passport number, CNIC number, bank login or card details in this tool.
 - Always follow the official embassy or visa centre checklist for your destination.
 
-## Contact SA Travel
+## Contact SA Travel & Visa Consultancy
 
 - Website: https://aftablatif.cv
 - WhatsApp: [+92 321 8084550](https://wa.me/923218084550)
